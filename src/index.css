@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@700&icon_names=account_balance,badge,contract,description,grid_view,local_shipping,monetization_on,play_arrow,verified&display=block');
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Inter:Regular';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter:Semi Bold';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans:Bold';
+  src: url('https://static.figma.com/font/PlusJakartaSans_wght__2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans:SemiBold';
+  src: url('https://static.figma.com/font/PlusJakartaSans_wght__2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Inter:Regular', Arial, sans-serif;
+  --font-ui: 'Inter:Semi Bold', Arial, sans-serif;
+  --font-display: 'Plus Jakarta Sans:Bold', Arial, sans-serif;
+  --font-display-semi: 'Plus Jakarta Sans:SemiBold', Arial, sans-serif;
+  --font-symbol: 'Material Symbols Outlined';
+  --color-ink: #1c1b18;
+  --color-muted: #57534e;
+  --color-gold: #755814;
+  --color-metal: #c5a049;
+  --color-paper: #faf8f5;
+  --color-cream: #f7f1e1;
+  --color-line: #e5e0d5;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: white;
+    color: var(--color-ink);
+  }
+
+  :where(button:not(:disabled)) {
+    cursor: pointer;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
